@@ -1,0 +1,15 @@
+{
+  "name": "saudi-validators",
+  "version": "1.0.0",
+  "description": "Validate Saudi IBANs (with bank name), national ID / Iqama numbers, ZATCA VAT numbers and mobile numbers. Zero dependencies.",
+  "main": "saudi-validators.js",
+  "types": "saudi-validators.d.ts",
+  "files": ["saudi-validators.js", "saudi-validators.d.ts"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["saudi", "iban", "validation", "national-id", "iqama", "vat", "zatca", "ksa", "mobile", "bank"],
+  "author": "Ameen Naji (https://github.com/amenalseady11)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/amenalseady11/saudi-validators.git" },
+  "homepage": "https://amenalseady11.github.io/saudi-validators/",
+  "engines": { "node": ">=16" }
+}

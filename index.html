@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>التحقق من الآيبان السعودي ورقم الهوية والرقم الضريبي | Saudi IBAN, ID and VAT validator</title>
+  <meta name="description" content="تحقق من صحة الآيبان السعودي واعرف اسم البنك، وتحقق من رقم الهوية الوطنية والإقامة والرقم الضريبي ورقم الجوال، مع فحص قوائم كاملة. Validate Saudi IBANs with bank name, national ID / Iqama, VAT and mobile numbers.">
+  <meta property="og:title" content="مدقق الأرقام السعودية | Saudi Validators">
+  <meta property="og:description" content="الآيبان واسم البنك، الهوية والإقامة، الرقم الضريبي، الجوال. يعمل في متصفحك فقط.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✅</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span>✅</span> <span data-i18n="appName"></span></div>
+    <button id="uiLangBtn" type="button"></button>
+  </header>
+
+  <main class="wrap">
+    <section class="card hero">
+      <h1 data-i18n="heroTitle"></h1>
+      <p data-i18n="heroSub"></p>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" class="tab active" data-tab="iban" data-i18n="tabIban"></button>
+      <button type="button" role="tab" class="tab" data-tab="id" data-i18n="tabId"></button>
+      <button type="button" role="tab" class="tab" data-tab="vat" data-i18n="tabVat"></button>
+      <button type="button" role="tab" class="tab" data-tab="mobile" data-i18n="tabMobile"></button>
+      <button type="button" role="tab" class="tab" data-tab="bulk" data-i18n="tabBulk"></button>
+    </nav>
+
+    <section class="card panel" id="panel-single">
+      <label><span id="singleLabel"></span>
+        <input id="single" type="text" class="big-input ltr" autocomplete="off" spellcheck="false">
+      </label>
+      <div id="singleResult" class="result" aria-live="polite"></div>
+    </section>
+
+    <section class="card panel" id="panel-bulk" hidden>
+      <label><span data-i18n="bulkLabel"></span>
+        <textarea id="bulk" class="mono" spellcheck="false"></textarea>
+      </label>
+      <div class="actions">
+        <button type="button" class="primary" id="bulkRun" data-i18n="bulkRun"></button>
+        <label class="file-btn"><input type="file" id="bulkFile" accept=".csv,.txt" hidden><span data-i18n="bulkFile"></span></label>
+        <button type="button" id="bulkCsv" data-i18n="bulkCsv" disabled></button>
+      </div>
+      <div id="bulkSummary" class="bulk-summary"></div>
+      <div class="table-scroll"><table class="data" id="bulkTable"></table></div>
+    </section>
+
+    <p class="note" data-i18n="note"></p>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footer"></span> ·
+    <a href="https://github.com/amenalseady11/saudi-validators" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="saudi-validators.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
